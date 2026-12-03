@@ -4,287 +4,157 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ChocoDream - Premium Chocolates</title>
-
+<title>ChocoDream | Premium Chocolates</title>
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, sans-serif;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    background: #fffaf4;
-    color: #351d15;
-}
-
-header {
-    background: #30180f;
-    padding: 22px 8%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-}
-
-.logo {
-    color: #e8c39b;
-    font-size: 28px;
-    font-weight: bold;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin-left: 22px;
-    font-size: 15px;
-}
-
-nav a:hover {
-    color: #e8c39b;
-}
-
-.hero {
-    min-height: 540px;
-    background:
-    linear-gradient(rgba(30,12,5,.55),rgba(30,12,5,.65)),
-    url("https://images.unsplash.com/photo-1511381939415-e44015466834?w=1600");
-    background-size: cover;
-    background-position: center;
-    display: flex;
-    align-items: center;
-    padding: 70px 10%;
-    color: white;
-}
-
-.hero-content {
-    max-width: 620px;
-}
-
-.hero h1 {
-    font-size: 58px;
-    line-height: 1.15;
-    margin-bottom: 22px;
-}
-
-.hero p {
-    font-size: 18px;
-    line-height: 1.7;
-    margin-bottom: 30px;
-}
-
-.btn {
-    display: inline-block;
-    background: #d6a675;
-    color: #30180f;
-    padding: 15px 30px;
-    border-radius: 5px;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-.btn:hover {
-    background: #f0cda8;
-}
-
-section {
-    padding: 75px 8%;
-    text-align: center;
-}
-
-.section-title {
-    font-size: 36px;
-    margin-bottom: 15px;
-}
-
-.subtitle {
-    color: #8a6a58;
-    margin-bottom: 40px;
-}
-
-.products {
-    display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-    gap: 25px;
-}
-
-.card {
-    background: white;
-    border-radius: 12px;
-    overflow: hidden;
-    box-shadow: 0 5px 20px rgba(0,0,0,.09);
-    transition: .3s;
-}
-
-.card:hover {
-    transform: translateY(-8px);
-}
-
-.card img {
-    width: 100%;
-    height: 240px;
-    object-fit: cover;
-}
-
-.card h3 {
-    font-size: 21px;
-    margin: 18px 10px 10px;
-}
-
-.card p {
-    color: #826b5e;
-    padding: 0 15px 22px;
-    line-height: 1.5;
-}
-
-.about {
-    background: #f0e2d1;
-}
-
-.about p {
-    max-width: 750px;
-    margin: auto;
-    line-height: 1.9;
-    font-size: 17px;
-}
-
-.offer {
-    background: #46271b;
-    color: white;
-}
-
-.offer h2 {
-    font-size: 38px;
-    margin-bottom: 18px;
-}
-
-.offer p {
-    margin-bottom: 28px;
-}
-
-.contact p {
-    margin: 15px;
-    color: #765c4e;
-}
-
-footer {
-    background: #30180f;
-    color: white;
-    text-align: center;
-    padding: 25px;
-}
-
-@media(max-width:650px) {
-    header {
-        justify-content: center;
-        gap: 18px;
-    }
-
-    nav {
-        text-align: center;
-    }
-
-    nav a {
-        display: inline-block;
-        margin: 8px;
-    }
-
-    .hero h1 {
-        font-size: 39px;
-    }
-}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#fffaf4;color:#382016}
+header{background:#32180f;color:white;padding:20px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{font-size:27px;color:#f5c78c;font-weight:bold}
+nav a{color:white;text-decoration:none;margin-left:18px}
+.hero{text-align:center;padding:90px 20px;background:linear-gradient(#27130c99,#27130c99),url('https://images.unsplash.com/photo-1548907040-4d42c7b5a3a4?w=1600') center/cover;color:white}
+.hero h1{font-size:45px;margin-bottom:15px}
+.hero p{font-size:18px;margin-bottom:25px}
+.btn{background:#e9bd80;color:#32180f;border:0;padding:12px 22px;border-radius:6px;cursor:pointer;font-weight:bold}
+section{padding:55px 7%}
+.heading{text-align:center;font-size:32px;margin-bottom:30px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px}
+.card{background:white;border-radius:12px;overflow:hidden;box-shadow:0 3px 15px #00000012;padding-bottom:20px;text-align:center}
+.card img{width:100%;height:190px;object-fit:cover}
+.card h3{margin:15px 0 8px}
+.price{color:#9b4c20;font-size:20px;font-weight:bold;margin-bottom:12px}
+.card button{margin:4px}
+.cart{background:#f4e6d7;border-radius:12px;padding:25px}
+.cart-item{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid #d9c2ad}
+.cart button{margin-top:12px}
+#total{font-weight:bold;font-size:22px;margin-top:18px}
+footer{background:#32180f;color:white;text-align:center;padding:30px}
+@media(max-width:600px){header{justify-content:center}nav a{margin:0 7px;font-size:14px}.hero h1{font-size:32px}}
 </style>
 </head>
-
 <body>
 
 <header>
-    <div class="logo">🍫 ChocoDream</div>
-
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#products">Products</a>
-        <a href="#contact">Contact</a>
-    </nav>
+<div class="logo">🍫 ChocoDream</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#products">Products</a>
+<a href="#cart">My Cart 🛒</a>
+<a href="#contact">Contact</a>
+</nav>
 </header>
 
 <div class="hero" id="home">
-    <div class="hero-content">
-        <h1>Discover The Magic Of Chocolate</h1>
-        <p>
-            Indulge in rich, creamy and delicious chocolates.
-            Every bite is made to bring happiness and sweetness
-            into your life.
-        </p>
-        <a href="#products" class="btn">Explore Chocolates</a>
-    </div>
+<h1>Discover The Magic Of Chocolate</h1>
+<p>Premium chocolates made with love. Sweetness in every bite!</p>
+<a href="#products"><button class="btn">Shop Now</button></a>
 </div>
 
-<section id="about" class="about">
-    <h2 class="section-title">Welcome To ChocoDream</h2>
-    <p>
-        ChocoDream is a world of delicious chocolate and sweet
-        moments. We believe every celebration deserves something
-        special. Discover wonderful chocolate experiences made
-        for people who love sweetness.
-    </p>
-</section>
-
 <section id="products">
-    <h2 class="section-title">Our Special Chocolates</h2>
-    <p class="subtitle">A little sweetness makes life beautiful</p>
+<h2 class="heading">🍫 Our Chocolate Collection</h2>
+<div class="products">
 
-    <div class="products">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1511381939415-e44015466834?w=600" alt="Chocolate Truffles">
+<h3>Chocolate Truffles</h3>
+<p class="price">₹299</p>
+<button class="btn" onclick="addToCart('Chocolate Truffles',299)">Add to Cart</button>
+</div>
 
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1548907040-4d42f0e8f9b1?w=600" alt="Dark Chocolate">
-            <h3>Dark Chocolate</h3>
-            <p>Rich taste and smooth texture.</p>
-        </div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1548907040-4d42c7b5a3a4?w=600" alt="Dark Chocolate">
+<h3>Dark Chocolate</h3>
+<p class="price">₹199</p>
+<button class="btn" onclick="addToCart('Dark Chocolate',199)">Add to Cart</button>
+</div>
 
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1575377427642-087cf684f29d?w=600" alt="Milk Chocolate">
-            <h3>Milk Chocolate</h3>
-            <p>Sweet, creamy and delightful.</p>
-        </div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?w=600" alt="Milk Chocolate">
+<h3>Milk Chocolate</h3>
+<p class="price">₹249</p>
+<button class="btn" onclick="addToCart('Milk Chocolate',249)">Add to Cart</button>
+</div>
 
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?w=600" alt="Chocolate Truffles">
-            <h3>Chocolate Truffles</h3>
-            <p>Small bites of pure happiness.</p>
-        </div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1549007994-cb92caebd54b?w=600" alt="Chocolate Gift Box">
+<h3>Chocolate Gift Box</h3>
+<p class="price">₹499</p>
+<button class="btn" onclick="addToCart('Chocolate Gift Box',499)">Add to Cart</button>
+</div>
 
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1511381939415-e44015466834?w=600" alt="Chocolate Gift Box">
-            <h3>Gift Chocolate Box</h3>
-            <p>Share love with sweet surprises.</p>
-        </div>
-
-    </div>
+</div>
 </section>
 
-<section class="offer">
-    <h2>Sweetness In Every Moment!</h2>
-    <p>Make your special moments even sweeter with ChocoDream.</p>
-    <a href="#contact" class="btn">Contact Us</a>
+<section id="cart">
+<h2 class="heading">🛒 My Shopping Cart</h2>
+<div class="cart">
+<div id="cartItems">Your cart is empty. Add some chocolates!</div>
+<p id="total">Total: ₹0</p>
+<button class="btn" onclick="checkout()">Checkout</button>
+<button class="btn" onclick="clearCart()">Clear Cart</button>
+</div>
 </section>
 
 <section id="contact">
-    <h2 class="section-title">Get In Touch</h2>
-    <p>We would love to hear from you!</p>
-    <p>Email: hello@chocodream.com</p>
-    <p>Phone: +91 98765 43210</p>
+<h2 class="heading">Contact ChocoDream</h2>
+<p style="text-align:center">Thank you for choosing ChocoDream! ❤️</p>
+<p style="text-align:center;margin-top:12px">Email: your-email@example.com</p>
 </section>
 
 <footer>
-    <p>© 2026 ChocoDream. All Rights Reserved.</p>
+<p>© 2026 ChocoDream. Made with ❤️ and Chocolate.</p>
 </footer>
+
+<script>
+let cart=[];
+
+function addToCart(name,price){
+let item=cart.find(p=>p.name===name);
+if(item){item.qty++}
+else{cart.push({name,price,qty:1})}
+showCart();
+alert(name+" added to your cart!");
+}
+
+function showCart(){
+let area=document.getElementById("cartItems");
+if(cart.length===0){
+area.innerHTML="Your cart is empty.";
+}else{
+area.innerHTML=cart.map((item,index)=>
+`<div class="cart-item">
+<span>${item.name} × ${item.qty}</span>
+<span>₹${item.price*item.qty}
+<button onclick="removeItem(${index})">Remove</button></span>
+</div>`).join("");
+}
+let total=cart.reduce((sum,item)=>sum+item.price*item.qty,0);
+document.getElementById("total").innerText="Total: ₹"+total;
+}
+
+function removeItem(index){
+cart.splice(index,1);
+showCart();
+}
+
+function clearCart(){
+cart=[];
+showCart();
+}
+
+function checkout(){
+if(cart.length===0){
+alert("Please add chocolates to your cart first!");
+return;
+}
+let message="Your ChocoDream Order:%0A";
+cart.forEach(item=>{
+message+=item.name+" x "+item.qty+" = Rs."+item.price*item.qty+"%0A";
+});
+let total=cart.reduce((sum,item)=>sum+item.price*item.qty,0);
+message+="Total: Rs."+total;
+alert("Your order summary is ready! Total: ₹"+total+". Contact the shop owner to complete your order.");
+}
+</script>
 
 </body>
 </html>
