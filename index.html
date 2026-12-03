@@ -1,0 +1,290 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ChocoDream - Premium Chocolates</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fffaf4;
+    color: #351d15;
+}
+
+header {
+    background: #30180f;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: #e8c39b;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #e8c39b;
+}
+
+.hero {
+    min-height: 540px;
+    background:
+    linear-gradient(rgba(30,12,5,.55),rgba(30,12,5,.65)),
+    url("https://images.unsplash.com/photo-1511381939415-e44015466834?w=1600");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 620px;
+}
+
+.hero h1 {
+    font-size: 58px;
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #d6a675;
+    color: #30180f;
+    padding: 15px 30px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #f0cda8;
+}
+
+section {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: #8a6a58;
+    margin-bottom: 40px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,.09);
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.card h3 {
+    font-size: 21px;
+    margin: 18px 10px 10px;
+}
+
+.card p {
+    color: #826b5e;
+    padding: 0 15px 22px;
+    line-height: 1.5;
+}
+
+.about {
+    background: #f0e2d1;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.9;
+    font-size: 17px;
+}
+
+.offer {
+    background: #46271b;
+    color: white;
+}
+
+.offer h2 {
+    font-size: 38px;
+    margin-bottom: 18px;
+}
+
+.offer p {
+    margin-bottom: 28px;
+}
+
+.contact p {
+    margin: 15px;
+    color: #765c4e;
+}
+
+footer {
+    background: #30180f;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width:650px) {
+    header {
+        justify-content: center;
+        gap: 18px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🍫 ChocoDream</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <div class="hero-content">
+        <h1>Discover The Magic Of Chocolate</h1>
+        <p>
+            Indulge in rich, creamy and delicious chocolates.
+            Every bite is made to bring happiness and sweetness
+            into your life.
+        </p>
+        <a href="#products" class="btn">Explore Chocolates</a>
+    </div>
+</div>
+
+<section id="about" class="about">
+    <h2 class="section-title">Welcome To ChocoDream</h2>
+    <p>
+        ChocoDream is a world of delicious chocolate and sweet
+        moments. We believe every celebration deserves something
+        special. Discover wonderful chocolate experiences made
+        for people who love sweetness.
+    </p>
+</section>
+
+<section id="products">
+    <h2 class="section-title">Our Special Chocolates</h2>
+    <p class="subtitle">A little sweetness makes life beautiful</p>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1548907040-4d42f0e8f9b1?w=600" alt="Dark Chocolate">
+            <h3>Dark Chocolate</h3>
+            <p>Rich taste and smooth texture.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1575377427642-087cf684f29d?w=600" alt="Milk Chocolate">
+            <h3>Milk Chocolate</h3>
+            <p>Sweet, creamy and delightful.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?w=600" alt="Chocolate Truffles">
+            <h3>Chocolate Truffles</h3>
+            <p>Small bites of pure happiness.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1511381939415-e44015466834?w=600" alt="Chocolate Gift Box">
+            <h3>Gift Chocolate Box</h3>
+            <p>Share love with sweet surprises.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="offer">
+    <h2>Sweetness In Every Moment!</h2>
+    <p>Make your special moments even sweeter with ChocoDream.</p>
+    <a href="#contact" class="btn">Contact Us</a>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Get In Touch</h2>
+    <p>We would love to hear from you!</p>
+    <p>Email: hello@chocodream.com</p>
+    <p>Phone: +91 98765 43210</p>
+</section>
+
+<footer>
+    <p>© 2026 ChocoDream. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
